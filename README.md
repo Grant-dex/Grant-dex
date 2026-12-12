@@ -5,7 +5,7 @@
 我做过面向中东、东南亚客户的工业设备技术售前，习惯从客户的真实问题出发，再判断 AI 能不能解决、该怎么落地。
 
 - 🎯 关注方向：AI 解决方案、AI Agent 落地、FDE（驻场落地工程师）
-- 🌏 语言：中文、英语（CET-6）、日语（JLPT N2），可直接对接海外客户
+- 🌏 语言：中文、英语（CET-4），可直接对接海外客户
 - 🛠 常用工具：Python、FastAPI、React、Cloudflare、DeepSeek / OpenAI 兼容接口、Docker
 
 ---
